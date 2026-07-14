@@ -1,0 +1,43 @@
+{
+  "project_name": "نظام إدارة مشاريع بيع بالتجزئة",
+  "project_type": "retail_management",
+  "color_palette": "amber-500 and orange-500",
+  "modules": [
+    "Products",
+    "Sales",
+    "Inventory",
+    "Customers"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_products",
+    "product_details",
+    "sales_report",
+    "inventory_management",
+    "customer_list",
+    "customer_details"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "list_products",
+      "product_details",
+      "sales_report"
+    ],
+    "admin": [
+      "index",
+      "list_products",
+      "product_details",
+      "sales_report",
+      "inventory_management",
+      "customer_list",
+      "customer_details"
+    ]
+  }
+}
